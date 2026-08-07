@@ -1,11 +1,28 @@
-<div align="center">
+# Brain Blaster — Neon Target Rush
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A simple, responsive browser shooting game built with plain HTML, CSS, and JavaScript.
 
-  <h1>Built with AI Studio</h2>
+## Play
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+The live GitHub Pages version is available at:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+**https://aiwithenoch.github.io/brainmassage/**
 
-</div>
+## Controls
+
+- **Move:** `A` / `D` or left / right arrow keys
+- **Aim:** mouse or pointer
+- **Shoot:** click, tap, or `Space`
+- **Mobile:** drag to move and tap to fire
+
+## Features
+
+- Increasing waves and difficulty
+- Score, lives, and persistent high score
+- Desktop and mobile controls
+- Lightweight sound effects using the Web Audio API
+- No frameworks or external assets
+
+## Run locally
+
+Open `index.html` in a browser, or serve the folder with any static file server.
